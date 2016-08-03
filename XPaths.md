@@ -10,9 +10,9 @@ All courses from Course-List: ".//*[contains(@id,'course')]"
 Now find the only a element and get the attribute title and href for the course title and link.
 
 ##Xpaths to weeks and files
-Be on the course page.
-Week-List: '//*[@id="main"]/div/div/ul'
-Weeks from Week-List: ".//*[contains(@id,'section')]"
+Be on the course page.  
+Week-List: '//*[@id="main"]/div/div/ul'  
+Weeks from Week-List: ".//*[contains(@id,'section')]"  
 
 
 
