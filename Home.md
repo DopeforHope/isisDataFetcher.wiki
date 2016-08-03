@@ -5,7 +5,7 @@ Hello and welcome to the ISIS Data Fetcher Project.
 [ISIS](https://isis.tu-berlin.de/) stands for Information System for Instructors and Student from the **TU Berlin**.  
 As far as I know ISIS bases on **Moodle** and has a **Shibboleth** Login in front.
 
-So the project is dedicated to all TU Students but everyone is invited to help. I can't provide a test account for you so if you want to use/test any code you have to have an ISIS account or the credentials from someone else.
+So the project is dedicated to all TU Students but everyone is invited to help. I can't provide a test account for non TU students so if you want to use/test any code you have to have an ISIS account or the credentials from someone else.
 
 
 ## Idea
