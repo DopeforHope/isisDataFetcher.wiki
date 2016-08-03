@@ -1,1 +1,0 @@
-Explenation of Shibboleth
