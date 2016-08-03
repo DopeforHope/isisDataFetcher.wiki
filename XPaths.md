@@ -1,6 +1,4 @@
-# XPaths
-
-Before you have to be on [https://isis.tu-berlin.de/my/index.php?mynumber=-2](https://isis.tu-berlin.de/my/index.php?mynumber=-2)
+At first you have to be on [https://isis.tu-berlin.de/my/index.php?mynumber=-2](https://isis.tu-berlin.de/my/index.php?mynumber=-2)
 
 That site shows all your courses.
 
