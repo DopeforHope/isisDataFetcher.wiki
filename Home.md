@@ -19,7 +19,7 @@ The following image shows how it works.
 
 ![Shibboleth Login](http://i.stack.imgur.com/LcVqI.png)
 [More informations...](http://stackoverflow.com/questions/16512965/logging-into-saml-shibboleth-authenticated-server-using-python)  
-So a simple curl request won't make it and you have to access the login page from the ISIS main site to get the initial cookie.
+So a simple curl request won't make it and you have to access the login page from the ISIS main page to get the initial cookie.
 
 My approach is very simply with **Selenium** which just follows the redirections.
 
