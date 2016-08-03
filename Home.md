@@ -2,7 +2,7 @@
 
 Hello and welcome to the ISIS Data Fetcher Project.
 
-[ISIS](https://isis.tu-berlin.de/) stands for Information System for Instructors and Student from the **TU Berlin**.
+[ISIS](https://isis.tu-berlin.de/) stands for Information System for Instructors and Student from the **TU Berlin**.  
 As far as I know ISIS bases on **Moodle** and has a **Shibboleth** Login in front.
 
 So the project is dedicated to all TU Students but everyone is invited to help. I can't provide a test account for you so if you want to use/test any code you have to have an ISIS account or the credentials from someone else.
@@ -14,11 +14,11 @@ I want a programm which downloads all **PDFs**, **ZIPs** and so on from all your
 
 ##Programm Sections
 ###Login
-The login from ISIS is done with **Shibboleth**.
+The login from ISIS is done with **Shibboleth**.  
 The following image shows how it works.
 
 ![Shibboleth Login](http://i.stack.imgur.com/LcVqI.png)
-[More informations...](http://stackoverflow.com/questions/16512965/logging-into-saml-shibboleth-authenticated-server-using-python)
+[More informations...](http://stackoverflow.com/questions/16512965/logging-into-saml-shibboleth-authenticated-server-using-python)  
 So a simple curl request won't make it and you have to access the login page from the ISIS main site to get the initial cookie.
 
 My approach is very simply with **Selenium** which just follows the redirections.
@@ -37,18 +37,18 @@ So in the end we will get a tree structure with the user, the courses as first l
 
 That means for example:
 
-user
-|-course1
-||-week1
-|||-pdffile1.pdf(link)
-|||-zip2.zip(link)
-||-week2
-|||-video.mp4(link)
-||-week3
-|-course2
-.
-.
-.
+user  
+|-course1  
+||-week1  
+|||-pdffile1.pdf(link)  
+|||-zip2.zip(link)  
+||-week2  
+|||-video.mp4(link)  
+||-week3  
+|-course2  
+.  
+.  
+.  
 
 
 
