@@ -11,6 +11,8 @@ So the project is dedicated to all TU Students but everyone is invited to help. 
 ## Idea
 I want a programm which downloads all **PDFs**, **ZIPs** and so on from all your courses from the ISIS website.
 
+Currently I programm in python and @Jokabe in bash.
+
 
 ##Programm Sections
 ###Login
@@ -19,12 +21,14 @@ The following image shows how it works.
 
 ![Shibboleth Login](http://i.stack.imgur.com/LcVqI.png)
 [More informations...](http://stackoverflow.com/questions/16512965/logging-into-saml-shibboleth-authenticated-server-using-python)  
-So a simple curl request won't make it and you have to access the login page from the ISIS main page to get the initial cookie.
+You have to access the login page from the ISIS main page to get the initial cookie.
 
 My approach is very simply with **Selenium** which just follows the redirections.
 
 If everything went well you should be on your ISIS page(https://isis.tu-berlin.de/my/) and have several cookies which you can use from now on to access all your pages.
 
+
+This is done in shell and python.
 
 ###Finding Courses, Weeks and Data
 Now we want to extract at first the courses which should be done with **XPaths** in my opinion.
